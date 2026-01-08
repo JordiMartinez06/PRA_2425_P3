@@ -1,3 +1,4 @@
+
 #ifndef BSTREE_H
 #define BSTREE_H
 
@@ -109,11 +110,9 @@ public:
         return n->elem;
     }
 
-    
-	T operator[](T e) const {
-        	return search(e);
-    	}
-
+    T operator[](T e) const {
+               return search(e);
+    }
 
     void insert(T e) {
         root = insert(root, e);
